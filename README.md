@@ -1,2 +1,2 @@
-# ChasingGhostsOlfactionVisionNavigation
-Chasing Ghosts: A Sim2Real Olfactory Navigation Stack with Optional Vision Augmentation
+# Chasing Ghosts
+A Sim2Real Olfactory Navigation Stack with Optional Vision Augmentation
